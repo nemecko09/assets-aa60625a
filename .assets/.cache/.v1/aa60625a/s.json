@@ -1,1 +1,1 @@
-{"run":"48836796749","url":"","port":"","health":"","restarts":0,"up":6722,"ts":1797016887,"status":"running","err":""}
+{"run":"48836796749","url":"","port":"","health":"","restarts":0,"up":7024,"ts":1797017189,"status":"running","err":"AttributeError: 'NoneType' object has no attribute 'document'"}
